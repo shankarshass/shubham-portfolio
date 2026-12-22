@@ -1,0 +1,289 @@
+{
+  "widths": {
+    "375": {
+      "innerWidth": 375,
+      "docScrollWidth": 375,
+      "hOverflow": false,
+      "h1": "ShubhamBhardwaj.",
+      "heroImgNatural": "900x1155",
+      "heroImgShown": "246x316",
+      "stats": [
+        "7.5+",
+        "₹50L+",
+        "10M+",
+        "~₹1Cr"
+      ],
+      "sections": [
+        "about",
+        "achievements",
+        "results",
+        "proof",
+        "ai-systems",
+        "videos",
+        "services",
+        "experience",
+        "skills",
+        "contact"
+      ],
+      "offenders": [
+        {
+          "tag": "DIV",
+          "cls": "marks-track",
+          "left": -201,
+          "right": 3073,
+          "text": "Edtech✦Universities✦Tally Solutions✦Clou"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 3064,
+          "right": 3073,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 2929,
+          "right": 3064,
+          "text": "Dating"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2920,
+          "right": 2929,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "dim",
+          "left": 2701,
+          "right": 2920,
+          "text": "Pharmaceutical"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2692,
+          "right": 2701,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 2509,
+          "right": 2692,
+          "text": "Automobile"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2500,
+          "right": 2509,
+          "text": "✦"
+        }
+      ],
+      "consoleErrors": []
+    },
+    "768": {
+      "innerWidth": 768,
+      "docScrollWidth": 753,
+      "hOverflow": false,
+      "h1": "ShubhamBhardwaj.",
+      "heroImgNatural": "900x1155",
+      "heroImgShown": "296x380",
+      "stats": [
+        "7.5+",
+        "₹50L+",
+        "10M+",
+        "~₹1Cr"
+      ],
+      "sections": [
+        "about",
+        "achievements",
+        "results",
+        "proof",
+        "ai-systems",
+        "videos",
+        "services",
+        "experience",
+        "skills",
+        "contact"
+      ],
+      "offenders": [
+        {
+          "tag": "DIV",
+          "cls": "marks-track",
+          "left": -211,
+          "right": 3062,
+          "text": "Edtech✦Universities✦Tally Solutions✦Clou"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 3053,
+          "right": 3062,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 2919,
+          "right": 3053,
+          "text": "Dating"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2909,
+          "right": 2919,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "dim",
+          "left": 2691,
+          "right": 2909,
+          "text": "Pharmaceutical"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2682,
+          "right": 2691,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 2498,
+          "right": 2682,
+          "text": "Automobile"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2489,
+          "right": 2498,
+          "text": "✦"
+        }
+      ],
+      "consoleErrors": []
+    },
+    "1440": {
+      "innerWidth": 1440,
+      "docScrollWidth": 1425,
+      "hOverflow": false,
+      "h1": "ShubhamBhardwaj.",
+      "heroImgNatural": "900x1155",
+      "heroImgShown": "296x380",
+      "stats": [
+        "7.5+",
+        "₹50L+",
+        "10M+",
+        "~₹1Cr"
+      ],
+      "sections": [
+        "about",
+        "achievements",
+        "results",
+        "proof",
+        "ai-systems",
+        "videos",
+        "services",
+        "experience",
+        "skills",
+        "contact"
+      ],
+      "offenders": [
+        {
+          "tag": "DIV",
+          "cls": "marks-track",
+          "left": -209,
+          "right": 3064,
+          "text": "Edtech✦Universities✦Tally Solutions✦Clou"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 3055,
+          "right": 3064,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 2920,
+          "right": 3055,
+          "text": "Dating"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2911,
+          "right": 2920,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "dim",
+          "left": 2693,
+          "right": 2911,
+          "text": "Pharmaceutical"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2683,
+          "right": 2693,
+          "text": "✦"
+        },
+        {
+          "tag": "SPAN",
+          "cls": "",
+          "left": 2500,
+          "right": 2683,
+          "text": "Automobile"
+        },
+        {
+          "tag": "I",
+          "cls": "",
+          "left": 2491,
+          "right": 2500,
+          "text": "✦"
+        }
+      ],
+      "consoleErrors": []
+    }
+  },
+  "interactions": {
+    "tabIgVisible": true,
+    "tabSeoHidden": true,
+    "tabIgSelected": "true",
+    "arrowKeyTab": "tab-yt",
+    "tabYtVisible": true,
+    "svc7Open": "true",
+    "svc1Closed": "false",
+    "grihvasVisible": true,
+    "lbOpen": true,
+    "lbTitle": "50M-view reel, organic",
+    "lbNextTitle": "2,845,714 account views",
+    "lbClosedByEsc": true,
+    "focusReturned": false,
+    "videoSrcSet": true,
+    "videoPlaying": false,
+    "videoTime": 0,
+    "copyText": "Copied",
+    "achNums": [
+      "₹50L+",
+      "₹36",
+      "~60%",
+      "10M+",
+      "179K+",
+      "48%",
+      "50M",
+      "2.85M",
+      "~₹1Cr"
+    ]
+  }
+}
